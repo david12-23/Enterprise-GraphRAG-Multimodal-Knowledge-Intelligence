@@ -1,0 +1,6 @@
+vendor_id,vendor_name,category,status,risk_level,annual_spend_usd
+V001,Northstar Cloud,Cloud Hosting,Approved,Low,180000
+V002,Apex Analytics,Business Intelligence,Approved,Medium,95000
+V003,BlueShield Systems,Cybersecurity,Under Review,High,72000
+V004,Metro Office Supply,Office Supplies,Approved,Low,12000
+V005,Vector Data Labs,Data Services,Approved,Medium,56000

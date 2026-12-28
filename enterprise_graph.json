@@ -1,0 +1,429 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/txt/Customer_Support.txt",
+      "id": "DOC::Customer_Support"
+    },
+    {
+      "node_type": "team",
+      "label": "Support Lead",
+      "id": "TEAM::Support Lead"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/txt/Data_Governance.txt",
+      "id": "DOC::Data_Governance"
+    },
+    {
+      "node_type": "team",
+      "label": "Data Governance Council",
+      "id": "TEAM::Data Governance Council"
+    },
+    {
+      "node_type": "concept",
+      "label": "confidential data",
+      "id": "CONCEPT::confidential data"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/txt/HR_Policy.txt",
+      "id": "DOC::HR_Policy"
+    },
+    {
+      "node_type": "team",
+      "label": "HR",
+      "id": "TEAM::HR"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/txt/Vendor_Management.txt",
+      "id": "DOC::Vendor_Management"
+    },
+    {
+      "node_type": "team",
+      "label": "Procurement",
+      "id": "TEAM::Procurement"
+    },
+    {
+      "node_type": "team",
+      "label": "Legal",
+      "id": "TEAM::Legal"
+    },
+    {
+      "node_type": "concept",
+      "label": "data processing agreement",
+      "id": "CONCEPT::data processing agreement"
+    },
+    {
+      "node_type": "concept",
+      "label": "vendor risk reviews",
+      "id": "CONCEPT::vendor risk reviews"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/txt/Product_Alpha.txt",
+      "id": "DOC::Product_Alpha"
+    },
+    {
+      "node_type": "team",
+      "label": "Data Products",
+      "id": "TEAM::Data Products"
+    },
+    {
+      "node_type": "system",
+      "label": "Product Alpha",
+      "id": "SYSTEM::Product Alpha"
+    },
+    {
+      "node_type": "system",
+      "label": "analytics platform",
+      "id": "SYSTEM::analytics platform"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/txt/Business_Continuity.txt",
+      "id": "DOC::Business_Continuity"
+    },
+    {
+      "node_type": "team",
+      "label": "Infrastructure Operations",
+      "id": "TEAM::Infrastructure Operations"
+    },
+    {
+      "node_type": "system",
+      "label": "customer portal",
+      "id": "SYSTEM::customer portal"
+    },
+    {
+      "node_type": "concept",
+      "label": "recovery time objective",
+      "id": "CONCEPT::recovery time objective"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/txt/IT_Security.txt",
+      "id": "DOC::IT_Security"
+    },
+    {
+      "node_type": "team",
+      "label": "IT Security",
+      "id": "TEAM::IT Security"
+    },
+    {
+      "node_type": "team",
+      "label": "Security Operations Center",
+      "id": "TEAM::Security Operations Center"
+    },
+    {
+      "node_type": "concept",
+      "label": "multi-factor authentication",
+      "id": "CONCEPT::multi-factor authentication"
+    },
+    {
+      "node_type": "concept",
+      "label": "access reviews",
+      "id": "CONCEPT::access reviews"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/txt/Finance_Report.txt",
+      "id": "DOC::Finance_Report"
+    },
+    {
+      "node_type": "team",
+      "label": "Finance",
+      "id": "TEAM::Finance"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/pdf/Enterprise_Overview.pdf",
+      "id": "DOC::Enterprise_Overview"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/csv/incidents.csv",
+      "id": "DOC::incidents_row_0"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/csv/incidents.csv",
+      "id": "DOC::incidents_row_1"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/csv/incidents.csv",
+      "id": "DOC::incidents_row_2"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/csv/incidents.csv",
+      "id": "DOC::incidents_row_3"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/csv/incidents.csv",
+      "id": "DOC::incidents_row_4"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/csv/vendors.csv",
+      "id": "DOC::vendors_row_0"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/csv/vendors.csv",
+      "id": "DOC::vendors_row_1"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/csv/vendors.csv",
+      "id": "DOC::vendors_row_2"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/csv/vendors.csv",
+      "id": "DOC::vendors_row_3"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/csv/vendors.csv",
+      "id": "DOC::vendors_row_4"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/images/architecture_diagram.png",
+      "id": "DOC::architecture_diagram"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/images/security_workflow.png",
+      "id": "DOC::security_workflow"
+    },
+    {
+      "node_type": "document",
+      "source": "/content/Enterprise_GraphRAG/data/raw/images/dashboard_mockup.png",
+      "id": "DOC::dashboard_mockup"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::Customer_Support",
+      "target": "TEAM::Support Lead"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "TEAM::Support Lead",
+      "target": "DOC::Enterprise_Overview"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::Data_Governance",
+      "target": "TEAM::Data Governance Council"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::Data_Governance",
+      "target": "CONCEPT::confidential data"
+    },
+    {
+      "relation": "GOVERNS",
+      "source": "TEAM::Data Governance Council",
+      "target": "CONCEPT::confidential data"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::HR_Policy",
+      "target": "TEAM::HR"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "TEAM::HR",
+      "target": "DOC::Finance_Report"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "TEAM::HR",
+      "target": "DOC::Enterprise_Overview"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::Vendor_Management",
+      "target": "TEAM::Procurement"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::Vendor_Management",
+      "target": "TEAM::Legal"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::Vendor_Management",
+      "target": "CONCEPT::data processing agreement"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::Vendor_Management",
+      "target": "CONCEPT::vendor risk reviews"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "TEAM::Procurement",
+      "target": "DOC::Finance_Report"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "TEAM::Procurement",
+      "target": "DOC::Enterprise_Overview"
+    },
+    {
+      "relation": "APPROVES_PURCHASES_WITH",
+      "source": "TEAM::Procurement",
+      "target": "TEAM::Finance"
+    },
+    {
+      "relation": "REVIEWS",
+      "source": "TEAM::Legal",
+      "target": "CONCEPT::data processing agreement"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::Product_Alpha",
+      "target": "TEAM::Data Products"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::Product_Alpha",
+      "target": "SYSTEM::Product Alpha"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::Product_Alpha",
+      "target": "SYSTEM::analytics platform"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "TEAM::Data Products",
+      "target": "DOC::Enterprise_Overview"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "TEAM::Data Products",
+      "target": "DOC::incidents_row_2"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "SYSTEM::Product Alpha",
+      "target": "DOC::Enterprise_Overview"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "SYSTEM::analytics platform",
+      "target": "DOC::Enterprise_Overview"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::Business_Continuity",
+      "target": "TEAM::Infrastructure Operations"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::Business_Continuity",
+      "target": "SYSTEM::customer portal"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::Business_Continuity",
+      "target": "CONCEPT::recovery time objective"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "TEAM::Infrastructure Operations",
+      "target": "DOC::incidents_row_1"
+    },
+    {
+      "relation": "MAINTAINS",
+      "source": "TEAM::Infrastructure Operations",
+      "target": "SYSTEM::customer portal"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "SYSTEM::customer portal",
+      "target": "DOC::incidents_row_1"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::IT_Security",
+      "target": "TEAM::IT Security"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::IT_Security",
+      "target": "TEAM::Security Operations Center"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::IT_Security",
+      "target": "CONCEPT::multi-factor authentication"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::IT_Security",
+      "target": "CONCEPT::access reviews"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "TEAM::IT Security",
+      "target": "DOC::Enterprise_Overview"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "TEAM::IT Security",
+      "target": "DOC::incidents_row_0"
+    },
+    {
+      "relation": "ENFORCES",
+      "source": "TEAM::IT Security",
+      "target": "CONCEPT::multi-factor authentication"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "TEAM::Security Operations Center",
+      "target": "DOC::Enterprise_Overview"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "TEAM::Security Operations Center",
+      "target": "DOC::incidents_row_3"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "CONCEPT::multi-factor authentication",
+      "target": "DOC::Enterprise_Overview"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "CONCEPT::access reviews",
+      "target": "DOC::Enterprise_Overview"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "DOC::Finance_Report",
+      "target": "TEAM::Finance"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "TEAM::Finance",
+      "target": "DOC::Enterprise_Overview"
+    },
+    {
+      "relation": "MENTIONS",
+      "source": "TEAM::Finance",
+      "target": "DOC::incidents_row_4"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+question,expected_terms,matched,verified,citation_count
+What is the minimum password length?,14 characters,True,True,5
+How many annual paid leave days are provided?,18 annual paid leave days,True,True,5
+What is the customer portal recovery time objective?,4 hours,True,True,5
+What is the purchase quotation threshold?,"25,000 USD",True,True,5
+Who performs quarterly access reviews?,IT Security | Data Governance,True,True,5

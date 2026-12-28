@@ -1,0 +1,6 @@
+incident_id,title,priority,status,owner_team,resolution_minutes
+INC-1001,MFA login outage,P1,Resolved,IT Security,32
+INC-1002,Customer portal latency,P2,In Progress,Infrastructure Operations,105
+INC-1003,Dashboard export failure,P3,Resolved,Data Products,240
+INC-1004,Suspicious login alert,P1,Investigating,Security Operations Center,18
+INC-1005,Invoice approval delay,P2,Resolved,Finance,95

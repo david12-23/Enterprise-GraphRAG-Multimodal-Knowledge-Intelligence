@@ -1,0 +1,17 @@
+[
+  {
+    "image_id": "architecture_diagram",
+    "path": "/content/Enterprise_GraphRAG/data/raw/images/architecture_diagram.png",
+    "description": "architecture diagram"
+  },
+  {
+    "image_id": "security_workflow",
+    "path": "/content/Enterprise_GraphRAG/data/raw/images/security_workflow.png",
+    "description": "security workflow"
+  },
+  {
+    "image_id": "dashboard_mockup",
+    "path": "/content/Enterprise_GraphRAG/data/raw/images/dashboard_mockup.png",
+    "description": "dashboard mockup"
+  }
+]

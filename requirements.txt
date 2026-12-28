@@ -1,0 +1,9 @@
+PyMuPDF
+sentence-transformers
+faiss-cpu
+rank-bm25
+networkx
+pandas
+numpy
+fastapi
+streamlit

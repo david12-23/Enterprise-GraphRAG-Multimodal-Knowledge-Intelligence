@@ -1,0 +1,25 @@
+Check,Status
+Folder: data/raw,PASS
+Folder: data/processed,PASS
+Folder: data/images,PASS
+Folder: data/tables,PASS
+Folder: knowledge_graph,PASS
+Folder: vector_database,PASS
+Folder: models,PASS
+Folder: src,PASS
+Folder: evaluation,PASS
+Folder: reports,PASS
+Folder: screenshots,PASS
+Folder: config,PASS
+Folder: notebooks,PASS
+File: README.md,PASS
+File: requirements.txt,PASS
+File: config/config.json,PASS
+Configuration JSON,PASS
+Raw documents,PASS
+Processed data,PASS
+Knowledge graph,PASS
+Vector database,PASS
+Source code,PASS
+Evaluation,PASS
+Reports,PASS

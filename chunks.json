@@ -1,0 +1,163 @@
+[
+  {
+    "chunk_id": "Customer_Support_chunk_0",
+    "doc_id": "Customer_Support",
+    "source": "/content/Enterprise_GraphRAG/data/raw/txt/Customer_Support.txt",
+    "type": "text",
+    "text": "Customer Support Runbook Priority 1 incidents require acknowledgement within 15 minutes and escalation to the Support Lead. Priority 2 incidents require acknowledgement within 2 business hours. The support team tracks resolution time and customer satisfaction."
+  },
+  {
+    "chunk_id": "Data_Governance_chunk_0",
+    "doc_id": "Data_Governance",
+    "source": "/content/Enterprise_GraphRAG/data/raw/txt/Data_Governance.txt",
+    "type": "text",
+    "text": "Data Governance Standard The Data Governance Council owns enterprise data classification. Confidential data must be encrypted at rest and in transit. Data owners review access permissions every quarter."
+  },
+  {
+    "chunk_id": "HR_Policy_chunk_0",
+    "doc_id": "HR_Policy",
+    "source": "/content/Enterprise_GraphRAG/data/raw/txt/HR_Policy.txt",
+    "type": "text",
+    "text": "HR Policy | Leave and Attendance Employees receive 18 annual paid leave days. Sick leave requires manager notification. Remote work requires approval from the department manager. The HR department owns leave policy and employee onboarding."
+  },
+  {
+    "chunk_id": "Vendor_Management_chunk_0",
+    "doc_id": "Vendor_Management",
+    "source": "/content/Enterprise_GraphRAG/data/raw/txt/Vendor_Management.txt",
+    "type": "text",
+    "text": "Vendor Management Policy Vendors handling confidential information must sign a data processing agreement. Procurement performs annual vendor risk reviews. The Legal team reviews contract clauses and the Security team reviews technical controls."
+  },
+  {
+    "chunk_id": "Product_Alpha_chunk_0",
+    "doc_id": "Product_Alpha",
+    "source": "/content/Enterprise_GraphRAG/data/raw/txt/Product_Alpha.txt",
+    "type": "text",
+    "text": "Product Alpha Technical Brief Product Alpha is an enterprise analytics platform developed by the Data Products team. It supports dashboards, scheduled reports and role-based access control. Version 2.4 was released in October 2026."
+  },
+  {
+    "chunk_id": "Business_Continuity_chunk_0",
+    "doc_id": "Business_Continuity",
+    "source": "/content/Enterprise_GraphRAG/data/raw/txt/Business_Continuity.txt",
+    "type": "text",
+    "text": "Business Continuity Plan Critical systems must have documented recovery procedures. The target recovery time objective for the customer portal is 4 hours. Backup restoration tests are conducted every six months by Infrastructure Operations."
+  },
+  {
+    "chunk_id": "IT_Security_chunk_0",
+    "doc_id": "IT_Security",
+    "source": "/content/Enterprise_GraphRAG/data/raw/txt/IT_Security.txt",
+    "type": "text",
+    "text": "IT Security Policy All employees must use multi-factor authentication. Passwords must be at least 14 characters. Critical security incidents must be reported to the Security Operations Center within 30 minutes. The IT Security team manages access reviews every quarter."
+  },
+  {
+    "chunk_id": "Finance_Report_chunk_0",
+    "doc_id": "Finance_Report",
+    "source": "/content/Enterprise_GraphRAG/data/raw/txt/Finance_Report.txt",
+    "type": "text",
+    "text": "Finance Operations Report The FY2026 operating budget is 12 million USD. The procurement team must obtain three vendor quotations for purchases above 25,000 USD. Finance approves payments and performs monthly expense reconciliation."
+  },
+  {
+    "chunk_id": "Enterprise_Overview_chunk_0",
+    "doc_id": "Enterprise_Overview",
+    "source": "/content/Enterprise_GraphRAG/data/raw/pdf/Enterprise_Overview.pdf",
+    "type": "pdf",
+    "text": "ENTERPRISE KNOWLEDGE OVERVIEW HR Policy | Leave and Attendance Employees receive 18 annual paid leave days. Sick leave requires manager notification. Remote work requires approval from the department manager. The HR department owns leave policy and employee onboarding. IT Security Policy All employees must use multi-factor authentication. Passwords must be at least 14 characters. Critical security incidents must be reported to the Security Operations Center within 30 minutes. The IT Security team manages access reviews every quarter. Finance Operations Report The FY2026 operating budget is 12 million USD. The procurement team must obtain three vendor quotations for purchases above 25,000 USD. Finance approves payments and performs monthly expense reconciliation. Product Alpha Technical Brief Product Alpha is an enterprise analytics platform"
+  },
+  {
+    "chunk_id": "Enterprise_Overview_chunk_1",
+    "doc_id": "Enterprise_Overview",
+    "source": "/content/Enterprise_GraphRAG/data/raw/pdf/Enterprise_Overview.pdf",
+    "type": "pdf",
+    "text": "quotations for purchases above 25,000 USD. Finance approves payments and performs monthly expense reconciliation. Product Alpha Technical Brief Product Alpha is an enterprise analytics platform developed by the Data Products team. It supports dashboards, scheduled reports and role-based access control. Version 2.4 was released in October 2026. Customer Support Runbook Priority 1 incidents require acknowledgement within 15 minutes and escalation to the Support Lead. Priority 2 incidents require acknowledgement within 2 business hours. The support team tracks resolution time and customer satisfaction."
+  },
+  {
+    "chunk_id": "incidents_row_0_chunk_0",
+    "doc_id": "incidents_row_0",
+    "source": "/content/Enterprise_GraphRAG/data/raw/csv/incidents.csv",
+    "type": "table",
+    "text": "incident_id: INC-1001 | title: MFA login outage | priority: P1 | status: Resolved | owner_team: IT Security | resolution_minutes: 32"
+  },
+  {
+    "chunk_id": "incidents_row_1_chunk_0",
+    "doc_id": "incidents_row_1",
+    "source": "/content/Enterprise_GraphRAG/data/raw/csv/incidents.csv",
+    "type": "table",
+    "text": "incident_id: INC-1002 | title: Customer portal latency | priority: P2 | status: In Progress | owner_team: Infrastructure Operations | resolution_minutes: 105"
+  },
+  {
+    "chunk_id": "incidents_row_2_chunk_0",
+    "doc_id": "incidents_row_2",
+    "source": "/content/Enterprise_GraphRAG/data/raw/csv/incidents.csv",
+    "type": "table",
+    "text": "incident_id: INC-1003 | title: Dashboard export failure | priority: P3 | status: Resolved | owner_team: Data Products | resolution_minutes: 240"
+  },
+  {
+    "chunk_id": "incidents_row_3_chunk_0",
+    "doc_id": "incidents_row_3",
+    "source": "/content/Enterprise_GraphRAG/data/raw/csv/incidents.csv",
+    "type": "table",
+    "text": "incident_id: INC-1004 | title: Suspicious login alert | priority: P1 | status: Investigating | owner_team: Security Operations Center | resolution_minutes: 18"
+  },
+  {
+    "chunk_id": "incidents_row_4_chunk_0",
+    "doc_id": "incidents_row_4",
+    "source": "/content/Enterprise_GraphRAG/data/raw/csv/incidents.csv",
+    "type": "table",
+    "text": "incident_id: INC-1005 | title: Invoice approval delay | priority: P2 | status: Resolved | owner_team: Finance | resolution_minutes: 95"
+  },
+  {
+    "chunk_id": "vendors_row_0_chunk_0",
+    "doc_id": "vendors_row_0",
+    "source": "/content/Enterprise_GraphRAG/data/raw/csv/vendors.csv",
+    "type": "table",
+    "text": "vendor_id: V001 | vendor_name: Northstar Cloud | category: Cloud Hosting | status: Approved | risk_level: Low | annual_spend_usd: 180000"
+  },
+  {
+    "chunk_id": "vendors_row_1_chunk_0",
+    "doc_id": "vendors_row_1",
+    "source": "/content/Enterprise_GraphRAG/data/raw/csv/vendors.csv",
+    "type": "table",
+    "text": "vendor_id: V002 | vendor_name: Apex Analytics | category: Business Intelligence | status: Approved | risk_level: Medium | annual_spend_usd: 95000"
+  },
+  {
+    "chunk_id": "vendors_row_2_chunk_0",
+    "doc_id": "vendors_row_2",
+    "source": "/content/Enterprise_GraphRAG/data/raw/csv/vendors.csv",
+    "type": "table",
+    "text": "vendor_id: V003 | vendor_name: BlueShield Systems | category: Cybersecurity | status: Under Review | risk_level: High | annual_spend_usd: 72000"
+  },
+  {
+    "chunk_id": "vendors_row_3_chunk_0",
+    "doc_id": "vendors_row_3",
+    "source": "/content/Enterprise_GraphRAG/data/raw/csv/vendors.csv",
+    "type": "table",
+    "text": "vendor_id: V004 | vendor_name: Metro Office Supply | category: Office Supplies | status: Approved | risk_level: Low | annual_spend_usd: 12000"
+  },
+  {
+    "chunk_id": "vendors_row_4_chunk_0",
+    "doc_id": "vendors_row_4",
+    "source": "/content/Enterprise_GraphRAG/data/raw/csv/vendors.csv",
+    "type": "table",
+    "text": "vendor_id: V005 | vendor_name: Vector Data Labs | category: Data Services | status: Approved | risk_level: Medium | annual_spend_usd: 56000"
+  },
+  {
+    "chunk_id": "architecture_diagram_chunk_0",
+    "doc_id": "architecture_diagram",
+    "source": "/content/Enterprise_GraphRAG/data/raw/images/architecture_diagram.png",
+    "type": "image_metadata",
+    "text": "Image asset: architecture diagram. Visual asset filename architecture_diagram.png."
+  },
+  {
+    "chunk_id": "security_workflow_chunk_0",
+    "doc_id": "security_workflow",
+    "source": "/content/Enterprise_GraphRAG/data/raw/images/security_workflow.png",
+    "type": "image_metadata",
+    "text": "Image asset: security workflow. Visual asset filename security_workflow.png."
+  },
+  {
+    "chunk_id": "dashboard_mockup_chunk_0",
+    "doc_id": "dashboard_mockup",
+    "source": "/content/Enterprise_GraphRAG/data/raw/images/dashboard_mockup.png",
+    "type": "image_metadata",
+    "text": "Image asset: dashboard mockup. Visual asset filename dashboard_mockup.png."
+  }
+]

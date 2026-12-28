@@ -1,0 +1,13 @@
+{
+  "project_name": "Enterprise GraphRAG & Multimodal Knowledge Intelligence Platform",
+  "version": "1.0.0",
+  "text_embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "image_embedding_model": "openai/clip-vit-base-patch32",
+  "vector_database": "FAISS",
+  "keyword_search": "BM25",
+  "knowledge_graph": "NetworkX",
+  "chunk_size_words": 120,
+  "chunk_overlap_words": 25,
+  "top_k": 5,
+  "random_seed": 42
+}

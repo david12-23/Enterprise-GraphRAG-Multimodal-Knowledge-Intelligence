@@ -1,0 +1,10 @@
+{
+  "project": "Enterprise GraphRAG & Multimodal Knowledge Intelligence Platform",
+  "records": 22,
+  "chunks": 23,
+  "graph_nodes": 41,
+  "graph_edges": 43,
+  "faiss_vectors": 23,
+  "evaluation_match_rate": 1.0,
+  "evaluation_cases": 5
+}
