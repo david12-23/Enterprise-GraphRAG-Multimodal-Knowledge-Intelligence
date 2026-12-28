@@ -1,3 +1,200 @@
 # Enterprise GraphRAG & Multimodal Knowledge Intelligence Platform
 
-This project implements an agentic enterprise knowledge assistant using semantic search, Keyword match (BM25), and a NetworkX knowledge graph.
+An enterprise-grade AI knowledge platform combining **Graph Retrieval-Augmented Generation (GraphRAG), vector search, multimodal document intelligence, and evidence-grounded question answering**.
+
+## Overview
+
+The Enterprise GraphRAG & Multimodal Knowledge Intelligence Platform is designed to transform unstructured enterprise information into an interconnected, searchable knowledge system.
+
+It combines semantic retrieval with knowledge graph relationships to help users discover relevant information, understand connections between entities, and generate context-aware answers grounded in source documents.
+
+## Key Features
+
+- **GraphRAG:** Retrieve information using relationships between entities and concepts.
+- **Vector Search:** Perform semantic similarity search over document embeddings.
+- **Knowledge Graph:** Extract and organize entities and relationships.
+- **Multimodal Intelligence:** Support document content and associated image/table metadata.
+- **Document Processing:** Ingest, clean, chunk, and index enterprise documents.
+- **Evidence-Grounded Q&A:** Generate answers supported by retrieved context.
+- **Evaluation:** Assess retrieval quality and answer relevance.
+- **Modular Architecture:** Separate ingestion, retrieval, graph construction, and evaluation components.
+
+## Architecture
+
+```text
+Enterprise Documents
+        |
+        v
+Document Ingestion
+        |
+        v
+Text / Image / Table Processing
+        |
+        v
+Chunking and Metadata Extraction
+        |
+        +----------------------+
+        |                      |
+        v                      v
+   Vector Database       Knowledge Graph
+        |                      |
+        v                      v
+   Semantic Search        Graph Retrieval
+        |                      |
+        +----------+-----------+
+                   |
+                   v
+             Hybrid Retrieval
+                   |
+                   v
+             Context Builder
+                   |
+                   v
+             LLM Answering
+                   |
+                   v
+        Evidence-Grounded Response
+                   |
+                   v
+              Evaluation
+```
+
+## Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Language | Python |
+| Development | Google Colab, Jupyter Notebook |
+| AI / ML | Machine Learning, NLP, LLMs |
+| RAG | GraphRAG, Semantic Retrieval |
+| Vector Search | FAISS / ChromaDB |
+| Knowledge Graph | NetworkX / Graph Database |
+| Document Processing | PyMuPDF, Python |
+| Data Processing | Pandas, NumPy |
+| Evaluation | Retrieval and answer-quality metrics |
+| Version Control | Git, GitHub |
+
+*The final stack should reflect the libraries actually implemented in the project.*
+
+## Project Structure
+
+```text
+Enterprise_GraphRAG_Multimodal_Knowledge_Intelligence_Platform/
+│
+├── notebooks/
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   ├── images/
+│   └── tables/
+│
+├── knowledge_graph/
+├── vector_database/
+├── models/
+├── src/
+├── evaluation/
+├── reports/
+├── screenshots/
+├── config/
+│   └── config.json
+│
+├── requirements.txt
+├── README.md
+└── LICENSE
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/david12-23/Enterprise-GraphRAG-Multimodal-Knowledge-Intelligence.git
+```
+
+Navigate to the project:
+
+```bash
+cd Enterprise-GraphRAG-Multimodal-Knowledge-Intelligence
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run in Google Colab
+
+1. Open Google Colab.
+2. Upload or clone the repository.
+3. Open the project notebook.
+4. Install the required dependencies.
+5. Run the notebook cells in sequence.
+6. Process the sample enterprise documents.
+7. Build the knowledge graph and vector index.
+8. Execute GraphRAG retrieval and question answering.
+9. Review evaluation reports.
+
+## Example Use Cases
+
+- Enterprise document intelligence
+- Internal knowledge assistants
+- Research and information discovery
+- Relationship-based question answering
+- Multimodal document search
+- Business knowledge management
+
+## Learning Outcomes
+
+- Understanding GraphRAG architecture
+- Building semantic retrieval pipelines
+- Knowledge graph construction
+- Combining graph and vector retrieval
+- Processing enterprise documents
+- Building evidence-grounded LLM applications
+- Evaluating RAG systems
+
+## Project Validation
+
+Project validation should cover:
+
+- Required directory and file checks
+- Configuration validation
+- Document ingestion
+- Chunking and metadata extraction
+- Knowledge graph creation
+- Vector index creation
+- Retrieval pipeline execution
+- Answer generation
+- Evaluation report generation
+
+See the `reports/` directory for validation results generated by the notebook.
+
+## Future Enhancements
+
+- Neo4j integration
+- Advanced multimodal embeddings
+- Vision-language model integration
+- Agentic GraphRAG workflows
+- FastAPI backend
+- Streamlit enterprise dashboard
+- Docker deployment
+- Cloud deployment on AWS or Azure
+
+## Author
+
+**RAJI M (David)**  
+AI/ML Engineer | Generative AI | RAG | LLM Applications
+
+GitHub: https://github.com/david12-23  
+LinkedIn: https://linkedin.com/in/david-raj-ai
+
+---
+
+*This project is developed as part of an applied Generative AI and enterprise AI engineering portfolio.*
+License
+
+This project is licensed under the MIT License. See LICENSE for details.
+## License
+
+This project is licensed under the MIT License. See
